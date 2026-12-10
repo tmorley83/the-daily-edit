@@ -1,15 +1,19 @@
-# The Daily Edit — version 1.0
+# The Daily Edit — version 1.1
 
-Mobile-first static website: nine linked HTML pages, shared styles and shared JavaScript.
+Mobile-first static website: nine linked HTML pages, shared styles and shared JavaScript. No build step or API keys.
 
-## Preview
-Unzip, then double-click `index.html`. No installation or server required.
+## Version 1.1
+- Live weather summary on homepage, including NWS alert counts.
+- Two locations, 24-hour and seven-day forecasts, current model-based conditions, daylight, wind and humidity.
+- NWS alerts, regional radar (play/pause) and area forecast discussion with official fallback links.
+- Weather refreshes every 15 minutes while the page is visible, and on demand on The Forecast.
+- Other sections retain foundation previews. Model comparison, storm tracking and cross-device personal storage are not implemented yet.
 
-## Publish
-Create a public GitHub repository named `the-daily-edit`. Upload the files inside this folder (not the folder itself). In Settings → Pages choose Deploy from a branch, main, /(root), then Save. The site will be available at the URL shown in Pages after deployment.
+## Preview and publish
+Open `index.html` in your browser. Some external APIs may restrict requests from file:// pages; test the published HTTPS site as well. To update, copy files into the existing cloned repository (do not replace the .git folder). Review changes in GitHub Desktop, commit to main, then Push origin. Existing GitHub Pages configuration will deploy the update.
 
 ## Learn
-HTML defines content, `styles.css` controls layout and design (mobile-first media queries), and `app.js` handles the current date and the mobile menu. Edit a heading or color, save, and reload your browser.
+HTML defines content; styles.css defines shared design; app.js handles date and navigation. weather.css defines mobile-first weather layouts; weather.js fetches JSON and renders it using browser DOM methods. No secrets in the public repository.
 
-## Status
-Foundation only: source links work; live feeds, recommendations, weather, tracking, alerts and personal data are not yet connected. Do not add private information or API keys to the public repository.
+## Sources
+Open-Meteo: https://open-meteo.com/ (model-based weather; data CC BY 4.0, free API for noncommercial use within limits). NWS: https://www.weather.gov/ (official alerts, radar, discussion). This website is not an emergency alerting service.
